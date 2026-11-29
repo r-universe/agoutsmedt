@@ -5,3 +5,6 @@
 [submodule "biblionetwork"]
 	path = biblionetwork
 	url = https://github.com/agoutsmedt/biblionetwork
+[submodule "networkflow"]
+	path = networkflow
+	url = https://github.com/agoutsmedt/networkflow
